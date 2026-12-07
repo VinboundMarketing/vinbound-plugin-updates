@@ -1,0 +1,17 @@
+{
+    "name": "Vinbound Tasting Room Status",
+    "slug": "vinbound-tasting-room-status",
+    "version": "1.0.1",
+    "download_url": "https://updates.vinboundmarketing.com/vinbound-tasting-room-status/vinbound-tasting-room-status.zip",
+    "homepage": "https://vinboundmarketing.com",
+    "requires": "6.5",
+    "tested": "7.1",
+    "requires_php": "7.4",
+    "last_updated": "2026-12-06 22:13:46",
+    "author": "Vinbound Marketing",
+    "author_homepage": "https://vinboundmarketing.com",
+    "sections": {
+        "description": "<p>A floating \"Open now\" status for winery websites: live open or closed status from the tasting room hours, today's pour list, weather, and upcoming closures. Staff update it in WordPress or in a Google Sheet. Works with any theme or page builder.</p>",
+        "changelog": "<h4>1.0.1</h4><ul><li>On phones and tablets, visitors can swipe the tab sideways to put it away, or tap &quot;Hide for 24 hours&quot; in the card. It comes back for that visitor 24 hours later. Can be switched off under Display.</li><li>The status sits lower on phones, with its own &quot;From the bottom on phones&quot; setting (10 px to start with).</li><li>A theme&#039;s &quot;back to top&quot; button is hidden when it would sit behind the status and peek out. Can be switched off under Display.</li></ul><h4>1.0.0</h4><ul><li>First release.</li></ul>"
+    }
+}
